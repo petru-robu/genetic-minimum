@@ -1,0 +1,1278 @@
+Initial population is: 
+X = ['1001100100110000', '0101110110000101', '1001100111010100', '0000001110010000', '0111001100000110', '0001001010110111', '0110100111011100', '0011110010001010', '1001000010111010', '0000001000011111', '0010100100100001', '0011100111101110'] 
+B = [1.9216, 0.3941, 1.938, -1.9088, 0.9446, -1.5209, 0.71, -0.4502, 1.705, -1.9457, -0.9471, -0.517]
+f(X) = [5.63307, 1.60456, 6.09268, 15.3788, -0.76729, 3.13267, 0.33982, 0.7098, 1.11499, 17.15527, -0.97333, 0.42763]
+p = [0.113, 0.03219, 0.12222, 0.30851, -0.01539, 0.06284, 0.00682, 0.01424, 0.02237, 0.34415, -0.01953, 0.00858]
+cum_p = [0.113, 0.14519, 0.26742, 0.57593, 0.56053, 0.62338, 0.63019, 0.64443, 0.6668, 1.01095, 0.99142, 1.0]
+
+
+Selecting 9 cromozomes...
+
+
+
+Crossing 1001100111010100 with 1001100100110000 at idx 13
+
+
+
+Crossing 0000001110010000 with 0000001110010000 at idx 1
+
+
+
+Crossing 0000001000011111 with 0000001110010000 at idx 12
+
+
+
+Crossing 1001100100110000 with 0000001000011111 at idx 1
+
+
+
+Mutated 1001100111010000 into 1001100111010000
+
+
+
+Mutated 1001100100110100 into 1001100100110100
+
+
+
+Mutated 0000001110010000 into 0000001110010000
+
+
+
+Mutated 0000001110010000 into 0000001110010000
+
+
+
+Mutated 0000001000010000 into 1000001000010000
+
+
+
+Mutated 0000001110011111 into 0000001110011111
+
+
+
+Mutated 1000001000011111 into 1001001100011111
+
+
+
+Mutated 0001100100110000 into 0001100100110000
+
+
+
+Mutated 1001100100110000 into 1001100000110010
+
+
+
+Resulting population after crossover is: ['1001100111010000', '1001100100110100', '0000001110010000', '0000001110010000', '0000001000010000', '0000001110011111', '1000001000011111', '0001100100110000', '1001100100110000']
+Resulting population after mutating is: ['1001100111010000', '1001100100110100', '0000001110010000', '0000001110010000', '1000001000010000', '0000001110011111', '1001001100011111', '0001100100110000', '1001100000110010']
+
+
+
+Prepended the best surviors: ['0000001000011111', '0000001110010000', '1001100111010100', '1001100111010000', '1001100100110100', '0000001110010000', '0000001110010000', '1000001000010000', '0000001110011111', '1001001100011111', '0001100100110000', '1001100000110010']
+
+
+
+--- Generation 1 ---
+Best X: -1.9457
+Max Fitness: 17.155271646067558
+Mean Fitness: 4.154055786237937
+
+
+--- Generation 2 ---
+Best X: 3.6624
+Max Fitness: 249.29858425328104
+Mean Fitness: 30.70400418718694
+
+
+--- Generation 3 ---
+Best X: 3.6626
+Max Fitness: 249.36201640021275
+Mean Fitness: 168.45021184295777
+
+
+--- Generation 4 ---
+Best X: 3.6696
+Max Fitness: 251.589458635273
+Mean Fitness: 244.90673968686974
+
+
+--- Generation 5 ---
+Best X: 4.4824
+Max Fitness: 623.3325504997426
+Mean Fitness: 257.6750645742317
+
+
+--- Generation 6 ---
+Best X: 4.4824
+Max Fitness: 623.3325504997426
+Mean Fitness: 323.8186068186547
+
+
+--- Generation 7 ---
+Best X: 4.5336
+Max Fitness: 655.4795817260618
+Mean Fitness: 464.43159254773127
+
+
+--- Generation 8 ---
+Best X: 4.5336
+Max Fitness: 655.4795817260618
+Mean Fitness: 543.5171653564836
+
+
+--- Generation 9 ---
+Best X: 4.5336
+Max Fitness: 655.4795817260618
+Mean Fitness: 524.6405589665864
+
+
+--- Generation 10 ---
+Best X: 4.5336
+Max Fitness: 655.4795817260618
+Mean Fitness: 612.8761881218592
+
+
+--- Generation 11 ---
+Best X: 4.5336
+Max Fitness: 655.4795817260618
+Mean Fitness: 579.2115278099286
+
+
+--- Generation 12 ---
+Best X: 4.5336
+Max Fitness: 655.4795817260618
+Mean Fitness: 475.5763813064571
+
+
+--- Generation 13 ---
+Best X: 4.5339
+Max Fitness: 655.6714388240322
+Mean Fitness: 514.8055339613238
+
+
+--- Generation 14 ---
+Best X: 4.5339
+Max Fitness: 655.6714388240322
+Mean Fitness: 608.6335923911605
+
+
+--- Generation 15 ---
+Best X: 4.5339
+Max Fitness: 655.6714388240322
+Mean Fitness: 635.6345756897191
+
+
+--- Generation 16 ---
+Best X: 4.5339
+Max Fitness: 655.6714388240322
+Mean Fitness: 569.3049222608978
+
+
+--- Generation 17 ---
+Best X: 4.5402
+Max Fitness: 659.709929971451
+Mean Fitness: 615.0261898010139
+
+
+--- Generation 18 ---
+Best X: 4.5402
+Max Fitness: 659.709929971451
+Mean Fitness: 650.372575698266
+
+
+--- Generation 19 ---
+Best X: 4.5402
+Max Fitness: 659.709929971451
+Mean Fitness: 630.2461756927204
+
+
+--- Generation 20 ---
+Best X: 4.5403
+Max Fitness: 659.7741792592818
+Mean Fitness: 635.2239997151651
+
+
+--- Generation 21 ---
+Best X: 4.5403
+Max Fitness: 659.7741792592818
+Mean Fitness: 629.288212339352
+
+
+--- Generation 22 ---
+Best X: 4.5403
+Max Fitness: 659.7741792592818
+Mean Fitness: 572.7899586217754
+
+
+--- Generation 23 ---
+Best X: 4.5403
+Max Fitness: 659.7741792592818
+Mean Fitness: 632.2914435758308
+
+
+--- Generation 24 ---
+Best X: 4.5403
+Max Fitness: 659.7741792592818
+Mean Fitness: 533.0984715242898
+
+
+--- Generation 25 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 541.2939840831136
+
+
+--- Generation 26 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 600.0402369393108
+
+
+--- Generation 27 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 600.3469267420868
+
+
+--- Generation 28 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 659.8482372682175
+
+
+--- Generation 29 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 601.4910577450881
+
+
+--- Generation 30 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 573.1850659624516
+
+
+--- Generation 31 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 606.2805304010084
+
+
+--- Generation 32 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 650.8590800832667
+
+
+--- Generation 33 ---
+Best X: 4.5531
+Max Fitness: 668.0359335905865
+Mean Fitness: 652.1694321161722
+
+
+--- Generation 34 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 652.9750035184207
+
+
+--- Generation 35 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 657.0533187763389
+
+
+--- Generation 36 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 641.2175284666502
+
+
+--- Generation 37 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 549.7941922082947
+
+
+--- Generation 38 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 606.9227950876951
+
+
+--- Generation 39 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 529.7481344070653
+
+
+--- Generation 40 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 626.4682508268
+
+
+--- Generation 41 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 656.0837762242284
+
+
+--- Generation 42 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 654.2136569171257
+
+
+--- Generation 43 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 586.8691195465567
+
+
+--- Generation 44 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 630.8168752207442
+
+
+--- Generation 45 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 581.0902624018943
+
+
+--- Generation 46 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 510.37230961760906
+
+
+--- Generation 47 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 609.0846123763597
+
+
+--- Generation 48 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 580.911099099001
+
+
+--- Generation 49 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 646.4522127529912
+
+
+--- Generation 50 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 661.1578813199053
+
+
+--- Generation 51 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 562.2932151764386
+
+
+--- Generation 52 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 638.33364808434
+
+
+--- Generation 53 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 614.5110060567314
+
+
+--- Generation 54 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 604.2469298158056
+
+
+--- Generation 55 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 642.4101406761202
+
+
+--- Generation 56 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 609.3731087978691
+
+
+--- Generation 57 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 590.4986746402408
+
+
+--- Generation 58 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 526.775324557233
+
+
+--- Generation 59 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 658.9324788467239
+
+
+--- Generation 60 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 604.4868000293789
+
+
+--- Generation 61 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 617.3518120910345
+
+
+--- Generation 62 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 668.2899214876883
+
+
+--- Generation 63 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 612.4024941626641
+
+
+--- Generation 64 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 592.347791620037
+
+
+--- Generation 65 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 531.2464483837509
+
+
+--- Generation 66 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 585.4875558059535
+
+
+--- Generation 67 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 666.4850327966645
+
+
+--- Generation 68 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 610.0105671899041
+
+
+--- Generation 69 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 626.4016907460046
+
+
+--- Generation 70 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 666.4830496562134
+
+
+--- Generation 71 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 622.8421122807099
+
+
+--- Generation 72 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 647.9730706652396
+
+
+--- Generation 73 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 666.5307041625712
+
+
+--- Generation 74 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 617.3339771044199
+
+
+--- Generation 75 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 575.0494464612294
+
+
+--- Generation 76 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 660.81611965168
+
+
+--- Generation 77 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 647.5626711588535
+
+
+--- Generation 78 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 610.7454767991834
+
+
+--- Generation 79 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 666.4494487947587
+
+
+--- Generation 80 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 579.6847987955006
+
+
+--- Generation 81 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 589.3384728104206
+
+
+--- Generation 82 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 611.5361585574559
+
+
+--- Generation 83 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 591.4079876672315
+
+
+--- Generation 84 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 649.5646647247867
+
+
+--- Generation 85 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 644.7828600083066
+
+
+--- Generation 86 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 645.8253130126997
+
+
+--- Generation 87 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 657.046228323023
+
+
+--- Generation 88 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 593.5050736385175
+
+
+--- Generation 89 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 657.3150802085861
+
+
+--- Generation 90 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 629.0334438792587
+
+
+--- Generation 91 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 655.9679272876946
+
+
+--- Generation 92 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 598.4172457058825
+
+
+--- Generation 93 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 577.8008318688983
+
+
+--- Generation 94 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 628.0761412919026
+
+
+--- Generation 95 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 558.2892069636287
+
+
+--- Generation 96 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 580.2248479300806
+
+
+--- Generation 97 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 604.8661664662599
+
+
+--- Generation 98 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 655.3735963446101
+
+
+--- Generation 99 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 610.7444742727981
+
+
+--- Generation 100 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 633.099166672628
+
+
+--- Generation 101 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 613.1197700496064
+
+
+--- Generation 102 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 593.3533015245085
+
+
+--- Generation 103 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 509.38992058730247
+
+
+--- Generation 104 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 665.2054287203131
+
+
+--- Generation 105 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 507.61692697707025
+
+
+--- Generation 106 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 646.1521340657954
+
+
+--- Generation 107 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 621.2141353013984
+
+
+--- Generation 108 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 667.2072009829888
+
+
+--- Generation 109 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 611.5413153511226
+
+
+--- Generation 110 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 648.2505987753606
+
+
+--- Generation 111 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 601.2514997040224
+
+
+--- Generation 112 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 666.9593390187074
+
+
+--- Generation 113 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 645.9875709448711
+
+
+--- Generation 114 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 580.9123521370021
+
+
+--- Generation 115 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 626.1961623339611
+
+
+--- Generation 116 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 619.7430009464916
+
+
+--- Generation 117 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 580.54762426267
+
+
+--- Generation 118 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 614.4664781944159
+
+
+--- Generation 119 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 562.9993303352894
+
+
+--- Generation 120 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 655.0511356821087
+
+
+--- Generation 121 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 647.1049980141249
+
+
+--- Generation 122 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 541.8680741917177
+
+
+--- Generation 123 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 544.3596029364262
+
+
+--- Generation 124 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 547.3804024088732
+
+
+--- Generation 125 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 636.5050518302311
+
+
+--- Generation 126 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 579.5838862249283
+
+
+--- Generation 127 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 562.0659188176759
+
+
+--- Generation 128 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 666.6601573664042
+
+
+--- Generation 129 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 660.6252602427363
+
+
+--- Generation 130 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 552.5474072274618
+
+
+--- Generation 131 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 653.8267586974108
+
+
+--- Generation 132 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 517.8556383909785
+
+
+--- Generation 133 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 566.8710292081191
+
+
+--- Generation 134 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 570.2648829350254
+
+
+--- Generation 135 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 644.9730311321656
+
+
+--- Generation 136 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 667.9444083473683
+
+
+--- Generation 137 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 556.1528394306345
+
+
+--- Generation 138 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 565.956398690528
+
+
+--- Generation 139 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 614.8049895162916
+
+
+--- Generation 140 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 647.0044770057935
+
+
+--- Generation 141 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 667.4985705461924
+
+
+--- Generation 142 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 603.0754606359615
+
+
+--- Generation 143 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 546.3357373554971
+
+
+--- Generation 144 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 589.0414750414582
+
+
+--- Generation 145 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 607.4646939843818
+
+
+--- Generation 146 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 647.0502345067106
+
+
+--- Generation 147 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 648.540090833614
+
+
+--- Generation 148 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 556.8724799356884
+
+
+--- Generation 149 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 515.6298342642001
+
+
+--- Generation 150 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 559.0428449042544
+
+
+--- Generation 151 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 583.6925522113894
+
+
+--- Generation 152 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 615.3350933804985
+
+
+--- Generation 153 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 615.4435030926095
+
+
+--- Generation 154 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 579.509786098765
+
+
+--- Generation 155 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 609.0667705501759
+
+
+--- Generation 156 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 604.1588338076957
+
+
+--- Generation 157 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 610.7160496767076
+
+
+--- Generation 158 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 502.5853769884155
+
+
+--- Generation 159 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 626.2113708022442
+
+
+--- Generation 160 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 606.9346374066034
+
+
+--- Generation 161 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 532.5138853581392
+
+
+--- Generation 162 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 590.7137240401827
+
+
+--- Generation 163 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 631.6289770631896
+
+
+--- Generation 164 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 654.6189427241661
+
+
+--- Generation 165 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 611.2914773495983
+
+
+--- Generation 166 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 596.5873458010186
+
+
+--- Generation 167 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 532.7387887448236
+
+
+--- Generation 168 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 635.4036028668862
+
+
+--- Generation 169 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 599.1524431841623
+
+
+--- Generation 170 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 578.4587084628246
+
+
+--- Generation 171 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 572.3347906702533
+
+
+--- Generation 172 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 592.1605272692638
+
+
+--- Generation 173 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 547.2680468158306
+
+
+--- Generation 174 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 531.3060976813553
+
+
+--- Generation 175 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 591.7066154088858
+
+
+--- Generation 176 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 633.0649833474323
+
+
+--- Generation 177 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 588.8591997838247
+
+
+--- Generation 178 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 642.0938869521128
+
+
+--- Generation 179 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 609.6419556280797
+
+
+--- Generation 180 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 623.6816983267545
+
+
+--- Generation 181 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 631.1254417661127
+
+
+--- Generation 182 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 668.0901565573481
+
+
+--- Generation 183 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 668.1818842345846
+
+
+--- Generation 184 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 614.0642543079424
+
+
+--- Generation 185 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 611.6490095316994
+
+
+--- Generation 186 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 658.1754027130046
+
+
+--- Generation 187 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 577.0958780905703
+
+
+--- Generation 188 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 626.294517826393
+
+
+--- Generation 189 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 633.1061155833987
+
+
+--- Generation 190 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 544.4765074382162
+
+
+--- Generation 191 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 631.9906600861046
+
+
+--- Generation 192 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 652.5304723684357
+
+
+--- Generation 193 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 659.3023968333893
+
+
+--- Generation 194 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 638.0022286860315
+
+
+--- Generation 195 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 592.5799739447656
+
+
+--- Generation 196 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 623.7631960678194
+
+
+--- Generation 197 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 589.5216699073095
+
+
+--- Generation 198 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 595.6575968920424
+
+
+--- Generation 199 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 657.8461173242072
+
+
+--- Generation 200 ---
+Best X: 4.5535
+Max Fitness: 668.2953260730754
+Mean Fitness: 548.7951656767212
+
+
+---- Simulation Complete ------
+Final Best X: 4.5535
+Final Max Fitness: 668.2953260730754
+
+

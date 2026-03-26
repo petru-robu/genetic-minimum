@@ -1,0 +1,53 @@
+[
+    {
+        "population_size": 10,
+        "range": {"left": 0, "right": 5},
+        "polynomial": [0, 2, 0], 
+        "precision": 2,
+        "crossover_prob": 0.6,
+        "mutation_prob": 0.05,
+        "steps": 50
+    },
+    
+    {
+        "population_size": 6,
+        "range": {"left": -500, "right": 500},
+        "polynomial": [-2500, 100, -1],
+        "precision": 3,
+        "crossover_prob": 0.4,
+        "mutation_prob": 0.02,
+        "steps": 150
+    },
+
+    {
+        "population_size": 15,
+        "range": {"left": -10, "right": 10},
+        "polynomial": [-1000, 40, -10],
+        "precision": 2,
+        "crossover_prob": 0.7,
+        "mutation_prob": 0.1,
+        "steps": 60
+    },
+
+    {
+        "population_size": 20,
+        "range": {"left": -10, "right": 10},
+        "polynomial": [10, 0, -0.01],
+        "precision": 4,
+        "crossover_prob": 0.5,
+        "mutation_prob": 0.01,
+        "steps": 100
+    },
+
+    {
+        "population_size": 12,
+        "range": {"left": -2, "right": 2},
+        "polynomial": [2, 1, -5, -1, 2],
+        "precision": 4,
+        "crossover_prob": 0.8,
+        "mutation_prob": 0.03,
+        "steps": 200
+    }
+
+]
+
