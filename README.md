@@ -1,5 +1,4 @@
-# Genetic Algorithm Minimizer
-
+# Genetic Algorithm Maximizer
 This project implements a GA to find the global minimum of a polynomial function within a specified range. It transforms a continuous optimization problem into a discrete search using binary encoding.
 
 ## Steps
